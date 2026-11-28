@@ -1,1 +1,1 @@
-Tutorial for Bayesian-Occupancy Abundance Regression.
+Tutorial for Bayesian Occupancy-Abundance Regression.
